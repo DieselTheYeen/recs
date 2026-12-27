@@ -5,11 +5,23 @@
   display: none;
 }
 
+body:has(.nav a[href$='threadlog&uid=4450']),
+body:has(.nav a[href$='threadlog&uid=4830']),
+body:has(.nav a[href$='threadlog&uid=5538']),
+body:has(.nav a[href$='threadlog&uid=3266']),
 body:has(.nav a[href$='threadlog&uid=4446']),
 body:has(.nav a[href$='threadlog&uid=6022']),
 body:has(.nav a[href$='threadlog&uid=6301']) {
   .postwrap.fill:has(.plotter-wrapper) {
+    /*! background: linear-gradient(#000A, #0000 10%, #0000 90%, #000A), url('https://images.unsplash.com/photo-1606592641984-c9a1506d0705?fit=crop&w=1200&ar=5:6&blur=200') center/cover; */
+    /*! background: linear-gradient(#000A, #0000 10%, #0000 90%, #000A), url('https://images.unsplash.com/photo-1551985812-50fbcfa23da5?fit=crop&w=1200&ar=5:6&blur=200') center/cover; */
+    /*! background: linear-gradient(#000A, #0000 10%, #0000 90%, #000A), url('https://images.unsplash.com/photo-1575675416024-1db87a987c71?fit=crop&w=1200&ar=5:6&blur=200') center/cover; */
+    /*! background: linear-gradient(#000A, #0000 10%, #0000 90%, #000A), url('https://images.unsplash.com/photo-1578316177154-0d6801c903d8?fit=crop&w=1200&ar=5:6&blur=200') center/cover; */
+    /*! background: linear-gradient(#000A, #0000 10%, #0000 90%, #000A), url('https://images.unsplash.com/photo-1534738536007-ce5d2d83fc04?fit=crop&w=1200&ar=5:6&blur=200') center/cover; */
     background: linear-gradient(#000A, #0000 10%, #0000 90%, #000A), url('https://images.unsplash.com/photo-1633917881869-d0fe6f8d678e?fit=crop&w=1200&ar=5:6&blur=200') center/cover;
+    /*! background: linear-gradient(#000A, #0000 10%, #0000 90%, #000A), url('https://images.unsplash.com/photo-1510877208355-2f12a771f842?fit=crop&w=1200&ar=5:6&blur=200') center/cover; */
+    /*! background: linear-gradient(#000A, #0000 10%, #0000 90%, #000A), url('https://images.unsplash.com/photo-1601746793583-90729f230e3a?fit=crop&w=1200&ar=5:6&blur=200') center/cover; */
+    /*! background: linear-gradient(#000A, #0000 10%, #0000 90%, #000A), url('https://images.unsplash.com/photo-1676057868280-d6b982d82859?fit=crop&w=1200&ar=5:6&blur=200') center/cover; */
   }
   
   .plotter-placeholder {display: none;}
@@ -57,7 +69,7 @@ body:has(.nav a[href$='threadlog&uid=6301']) {
       border-radius: 3px;
       margin-bottom: unset;
       padding: 30px 20px 20px;
-      box-shadow: inset 0 0 60px #0008;
+      box-shadow: inset 0 0 60px #0008, 0 0 20px #000A;
       
       h2 {
         position: relative;
