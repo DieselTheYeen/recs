@@ -31,9 +31,9 @@
   margin: auto;
   
   .art {
-    width: 520px;
+    width: 400px;
+    aspect-ratio: 1 / 1;
     background: var(--img) center/100%;
-    aspect-ratio: 966 / 1193;
     outline: 1px dashed red;
     margin: auto;
   }
@@ -53,13 +53,16 @@
 /* Cemetery Table 3 -  */
 .dsl-ceme-v3 {
   outline: 1px dashed grey;
+  position: relative;
   width: 840px;
   margin: auto;
   
   .art {
-    width: 520px;
+    position: absolute;
+    inset: 0 auto 0 -40px;
+    width: 172px;
+    aspect-ratio: 172 / 259;
     background: var(--img) center/100%;
-    aspect-ratio: 966 / 1193;
     outline: 1px dashed red;
     margin: auto;
   }
