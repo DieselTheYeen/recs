@@ -2,9 +2,14 @@
   display: none;
 }
 
-body:has(.nav a[href$='threadlog&uid=6022']) .plotter-wrapper,
-body:has(.nav a[href$='threadlog&uid=6301']) .plotter-wrapper {
+body:has(.nav a[href$='threadlog&uid=6022']),
+body:has(.nav a[href$='threadlog&uid=6301']) {
+  .postwrap.fill:has(.plotter-wrapper) {
+    outline: 2px dashed yellow;
+  }
+  
   .plotter-placeholder {display: none;}
+  
   .plotter-content {
     display: block !important;
     outline: 1px dashed red;
