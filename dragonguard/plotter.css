@@ -1,5 +1,8 @@
-body:has(.nav a[href$='threadlog&uid=6022']) .plotter-content,
-body:has(.nav a[href$='threadlog&uid=6301']) .plotter-content {
-  display: block;
-  outline: 1px dashed red;
+body:has(.nav a[href$='threadlog&uid=6022']) .plotter-wrapper,
+body:has(.nav a[href$='threadlog&uid=6301']) .plotter-wrapper {
+  .plotter-placeholder {display: none;}
+  .plotter-content {
+    display: block !important;
+    outline: 1px dashed red;
+  }
 }
