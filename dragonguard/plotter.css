@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.cdnfonts.com/css/palatino');
 
 #quick_reply_form {
   display: none;
@@ -24,21 +25,24 @@ body:has(.nav a[href$='threadlog&uid=6301']) {
   .plotter-content {
     display: block !important;
     width: 900px;
-    margin: 40px auto;
-    font: 400 15px 'PT Serif';
+    margin: 0px auto 40px;
+    font: 400 15px 'PT Serif' sans-serif;
     color: #999;
     
     h1 {
-      color: ;
-      font: 400 26px 'PT Serif';
+      color: #b8a367;
+      font: 100 42px 'palatino', sans-serif;
       text-align: center;
-      margin: 40px;
+      margin: 0px auto 40px;
       text-transform: unset;
+      background: url('https://ik.imagekit.io/dzl/dragonguard/rnm_6_logo.png?tr=w-800') center no-repeat;
+      height: 360px;
+      line-height: 394px;
     }
     
     h2, h3 {
       color: color-mix(#979797, #fff);
-      font: 400 26px 'PT Serif';
+      font: 400 26px 'palatino', sans-serif;
     }
     
     .rules-wrapper {
