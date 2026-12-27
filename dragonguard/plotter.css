@@ -13,5 +13,19 @@ body:has(.nav a[href$='threadlog&uid=6301']) {
   .plotter-content {
     display: block !important;
     outline: 1px dashed red;
+    
+    .ranks {
+      width: 400px;
+      div {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 8px;
+      }      
+      span {
+        flex: 1;
+        background: #0004;
+        padding: 4px;
+      }
+    }
   }
 }
