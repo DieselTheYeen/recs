@@ -27,7 +27,7 @@ body:has(.nav a[href$='threadlog&uid=6301']) {
     margin: 40px auto;
     text-align: justify;
     font: 400 15px 'PT Serif';
-    color: gold;
+    color: #e1e1e1;
     
     h1 {
       color: ;
@@ -38,7 +38,7 @@ body:has(.nav a[href$='threadlog&uid=6301']) {
     }
     
     h2, h3 {
-      color: ;
+      color: inherit;
       font: 400 26px 'PT Serif';
     }
     
@@ -53,8 +53,9 @@ body:has(.nav a[href$='threadlog&uid=6301']) {
     }
     
     .ranks {
-      width: 400px;
+      width: 500px;
       margin: auto;
+      
       h2 {text-align: center;}
       
       div {
@@ -66,7 +67,9 @@ body:has(.nav a[href$='threadlog&uid=6301']) {
       span {
         flex: 1;
         background: #0004;
-        padding: 4px;
+        padding: 12px;
+        text-align: center;
+        border: 1px solid #000A;
       }
     }
   }
