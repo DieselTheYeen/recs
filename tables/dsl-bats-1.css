@@ -1,3 +1,77 @@
+/* Cemetery Table 1 - Center portrait with evil laugh */
 .dsl-ceme-v1 {
   outline: 1px dashed grey;
+  width: 840px;
+  margin: auto;
+  
+  .art {
+    width: 520px;
+    background: var(--img) center/100%;
+    aspect-ratio: 966 / 1193;
+    outline: 1px dashed red;
+    margin: auto;
+  }
+  
+  .content {
+    outline: 1px dashed green;
+    padding: 14px;
+    text-align: justify;
+    font: 16px courier;
+    
+    b, .mycode_b {
+      color: white;
+    }
+  }
+}
+
+/* Cemetery Table 2 -  */
+.dsl-ceme-v2 {
+  outline: 1px dashed grey;
+  width: 840px;
+  margin: auto;
+  
+  .art {
+    width: 520px;
+    background: var(--img) center/100%;
+    aspect-ratio: 966 / 1193;
+    outline: 1px dashed red;
+    margin: auto;
+  }
+  
+  .content {
+    outline: 1px dashed green;
+    padding: 14px;
+    text-align: justify;
+    font: 16px courier;
+    
+    b, .mycode_b {
+      color: white;
+    }
+  }
+}
+
+/* Cemetery Table 3 -  */
+.dsl-ceme-v3 {
+  outline: 1px dashed grey;
+  width: 840px;
+  margin: auto;
+  
+  .art {
+    width: 520px;
+    background: var(--img) center/100%;
+    aspect-ratio: 966 / 1193;
+    outline: 1px dashed red;
+    margin: auto;
+  }
+  
+  .content {
+    outline: 1px dashed green;
+    padding: 14px;
+    text-align: justify;
+    font: 16px courier;
+    
+    b, .mycode_b {
+      color: white;
+    }
+  }
 }
