@@ -24,7 +24,7 @@
   }
 }
 
-/* Cemetery Table 2 -  */
+/* Cemetery Table 2 - Trapped in tombstone */
 .dsl-ceme-v2 {
   outline: 1px dashed grey;
   width: 600px;
@@ -33,13 +33,15 @@
   .art {
     width: 400px;
     aspect-ratio: 1 / 1;
-    background: var(--img) center/100%;
+    background: #0008 var(--img) center/100%;
     outline: 1px dashed red;
     margin: auto;
   }
   
   .content {
     outline: 1px dashed green;
+    background: #666;
+    border: 14px solid white;
     padding: 30px;
     text-align: justify;
     font: 16px courier;
