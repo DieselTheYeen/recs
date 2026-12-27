@@ -27,7 +27,7 @@
 /* Cemetery Table 2 -  */
 .dsl-ceme-v2 {
   outline: 1px dashed grey;
-  width: 840px;
+  width: 600px;
   margin: auto;
   
   .art {
@@ -40,7 +40,7 @@
   
   .content {
     outline: 1px dashed green;
-    padding: 14px;
+    padding: 30px;
     text-align: justify;
     font: 16px courier;
     
@@ -54,12 +54,12 @@
 .dsl-ceme-v3 {
   outline: 1px dashed grey;
   position: relative;
-  width: 840px;
+  width: 520px;
   margin: auto;
   
   .art {
     position: absolute;
-    inset: 0 auto 0 -40px;
+    inset: 0 auto 0 -110px;
     width: 172px;
     aspect-ratio: 172 / 259;
     background: var(--img) center/100%;
@@ -69,7 +69,7 @@
   
   .content {
     outline: 1px dashed green;
-    padding: 14px;
+    padding: 30px;
     text-align: justify;
     font: 16px courier;
     
