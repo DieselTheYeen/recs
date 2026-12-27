@@ -1,3 +1,4 @@
-#plotter-content {
+body:has(.nav a[href$='threadlog&uid=6022']) .plotter-content {
+  display: block;
   outline: 1px dashed red;
 }
