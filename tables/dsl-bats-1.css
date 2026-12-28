@@ -27,11 +27,11 @@
 
 /* Cemetery Table 2 - Trapped in tombstone */
 .dsl-ceme-v2 {
-  width: 600px;
+  width: 640px;
   margin: auto;
   
   .art {
-    width: 400px;
+    width: 360px;
     aspect-ratio: 1 / 1;
     background: #0008 var(--img) center/100%;
     margin: auto;
@@ -44,8 +44,24 @@
     text-align: justify;
     font: 16px courier;
     
+    h2 {
+      font: 24px courier;
+      text-align: center;
+      margin: 10px 0px 32px;
+    }
+    
     b, .mycode_b {
       color: white;
+    }
+    
+    quote {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      text-transform: uppercase;
+      border: 1px solid #fff4;
+      border-width: 1px 0;
+      padding: 6px;
     }
   }
 }
