@@ -50,6 +50,7 @@
     padding: 12px;
     background: #404447;
     box-shadow: 0 6px 20px #000;
+    border-radius: 320px 320px 0 0;
   }
   
   .content {
@@ -60,12 +61,13 @@
     border-width: 4px 4px 4px 4px;
     border-color: #272b2d #4e5356 #666a6c #1f2123;
     box-shadow: inset 0 0 100px #161b21;
-    padding: 30px;
+    padding: 130px 30px 30px;
     text-align: justify;
     font: 16px courier;
     color: #bcbcbc;
     
-    h2 {
+    border-radius: 320px 320px 0 0;
+      h2 {
       font: 24px courier;
       text-align: center;
       margin: 10px 0px 32px;
@@ -84,7 +86,7 @@
       border-width: 1px 0;
       padding: 6px;
     }
-  }
+}
 }
 
 /* Cemetery Table 3 -  */
