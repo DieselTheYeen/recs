@@ -33,7 +33,7 @@
   .art {
     width: 360px;
     aspect-ratio: 1 / 1;
-    background: #0002 var(--img) center/100% no-repeat;
+    background: #0002 var(--img) center/102% no-repeat;
     margin: 2em auto 1em;
     
     box-shadow: inset 2px 2px 30px 20px #1118, 0 0 40px #fff4;
@@ -64,9 +64,10 @@
     padding: 130px 30px 30px;
     text-align: justify;
     font: 16px courier;
-    color: #bcbcbc;
+    color: #bec3c7;
     
     border-radius: 320px 320px 0 0;
+    text-shadow: 2px 1px 6px #000;
       h2 {
       font: 24px courier;
       text-align: center;
@@ -75,7 +76,7 @@
     }
     
     b, .mycode_b {
-      color: white;
+      color: #c1dbee;
     }
     
     quote {
