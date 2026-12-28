@@ -17,6 +17,7 @@
     padding: 14px;
     text-align: justify;
     font: 16px courier;
+    background: url('https://images.unsplash.com/photo-1742758521760-b4408e9825d4?q=80&w=900&fit=crop') center / cover;
     
     b, .mycode_b {
       color: white;
@@ -26,7 +27,6 @@
 
 /* Cemetery Table 2 - Trapped in tombstone */
 .dsl-ceme-v2 {
-  outline: 1px dashed grey;
   width: 600px;
   margin: auto;
   
@@ -34,14 +34,12 @@
     width: 400px;
     aspect-ratio: 1 / 1;
     background: #0008 var(--img) center/100%;
-    outline: 1px dashed red;
     margin: auto;
   }
   
   .content {
-    outline: 1px dashed green;
-    background: #666;
-    border: 14px solid white;
+    background: #303538;
+    border: 14px ridge #303538;
     padding: 30px;
     text-align: justify;
     font: 16px courier;
