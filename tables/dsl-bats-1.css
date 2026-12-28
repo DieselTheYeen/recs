@@ -33,13 +33,23 @@
   .art {
     width: 360px;
     aspect-ratio: 1 / 1;
-    background: #0008 var(--img) center/100%;
-    margin: auto;
+    background: #0004 var(--img) center/94% no-repeat;
+    margin: 2em auto;
+  }
+  
+  .cont-wrapper {
+    padding: 12px;
+    background: #404447;
+    box-shadow: inset 0 0 2px #9ea2a3;
   }
   
   .content {
-    background: #303538;
-    border: 14px ridge #303538;
+    opacity: 1;
+    background: #000 url(https://ik.imagekit.io/dzl/gen/tt/light-paper-fibers.png);
+    border-style: solid;
+    border-width: 4px 4px 4px 4px;
+    border-color: #272b2d #4e5356 #666a6c #1f2123;
+    box-shadow: inset 0 0 100px #161b21;
     padding: 30px;
     text-align: justify;
     font: 16px courier;
@@ -55,8 +65,7 @@
     }
     
     quote {
-      display: inline-block;
-      width: 100%;
+      display: block;
       text-align: center;
       text-transform: uppercase;
       border: 1px solid #fff4;
