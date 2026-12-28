@@ -33,9 +33,19 @@
   .art {
     width: 360px;
     aspect-ratio: 1 / 1;
-    background: #0004 var(--img) center/94% no-repeat;
-    margin: 2em auto;
-  }
+    background: #0004 var(--img) center/100% no-repeat;
+    margin: 2em auto 1em;
+    
+    box-shadow: inset 2px 2px 30px 20px #111, 0 0 30px #fffA;
+    border-style: solid;
+    border-width: 8px 6px 6px 8px;
+    border-color: #333 #666 #777 #111;
+    outline: 2px solid #444;
+      ~quote {
+      width: 360px;
+      margin: auto;
+    }
+}
   
   .cont-wrapper {
     padding: 12px;
@@ -45,7 +55,8 @@
   
   .content {
     opacity: 1;
-    background: #000 url(https://ik.imagekit.io/dzl/gen/tt/light-paper-fibers.png);
+    background: linear-gradient(#0f1518a1), url(https://ik.imagekit.io/dzl/gen/tt/light-paper-fibers.png);
+    background-blend-mode: overlay;
     border-style: solid;
     border-width: 4px 4px 4px 4px;
     border-color: #272b2d #4e5356 #666a6c #1f2123;
@@ -53,11 +64,13 @@
     padding: 30px;
     text-align: justify;
     font: 16px courier;
+    color: #bcbcbc;
     
     h2 {
       font: 24px courier;
       text-align: center;
       margin: 10px 0px 32px;
+      color: inherit;
     }
     
     b, .mycode_b {
