@@ -1,23 +1,23 @@
 /* Cemetery Table 1 - Center portrait with evil laugh */
 .dsl-ceme-v1 {
-  outline: 1px dashed grey;
-  width: 840px;
+  width: 760px;
   margin: auto;
+  position: relative;
   
   .art {
+    position: relative;
     width: 520px;
     background: var(--img) center/100%;
     aspect-ratio: 966 / 1193;
-    outline: 1px dashed red;
     margin: auto;
   }
   
   .content {
-    outline: 1px dashed green;
-    padding: 14px;
+    padding: 300px 24px 023px;
+    margin-top: -270px;
     text-align: justify;
     font: 16px courier;
-    background: url('https://images.unsplash.com/photo-1742758521760-b4408e9825d4?q=80&w=900&fit=crop') center / cover;
+    background: url('https://images.unsplash.com/photo-1742758521760-b4408e9825d4?q=80&w=900&fit=crop&blur=200') center / cover;
     
     b, .mycode_b {
       color: white;
