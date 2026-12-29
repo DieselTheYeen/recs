@@ -16,7 +16,7 @@
   --bg2: linear-gradient(#0002, #0004), var(--bg);
   
   --base: url("https://ik.imagekit.io/dzl/gen/tt/45-degree-fabric-dark.png?tr=rt-90"), radial-gradient(circle at bottom, #2c3e50, #bdc3c7); /*  grey steel */
-  --bg1: linear-gradient(gold), var(--base);
+  --bg1: linear-gradient(#a6a499), var(--base);
   --bg2: linear-gradient(#0003, #0007), var(--base);
   --bg3: var(--bg1);
   --bg4: linear-gradient(#0002, #0004), var(--base);
