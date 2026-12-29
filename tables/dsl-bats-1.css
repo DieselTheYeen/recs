@@ -6,19 +6,7 @@
   position: relative;
   z-index: 0;
   filter: drop-shadow(4px 6px 20px #000A);
-
-  
     
-  
-  --bg: url("https://ik.imagekit.io/dzl/gen/tt/45-degree-fabric-dark.png?tr=rt-90"), radial-gradient(circle at bottom, #2c3e50, #bdc3c7); /*  grey steel */  
-  --bg2: linear-gradient(#0002, #0004), var(--bg);
-  
-  --base: url("https://ik.imagekit.io/dzl/gen/tt/45-degree-fabric-dark.png?tr=rt-90"), radial-gradient(circle at bottom, #2c3e50, #bdc3c7); /*  grey steel */
-  --bg1: linear-gradient(#a6a499), var(--base);
-  --bg2: linear-gradient(#0003, #0007), var(--base);
-  --bg3: var(--bg1);
-  --bg4: linear-gradient(#0002, #0004), var(--base);
-  
   brd1 {
     display: block;
     position: relative;
@@ -28,24 +16,24 @@
     content: '';
     position: absolute;
     z-index: -1;
-    background: var(--bg1);
+    background: #a6a499;
     inset: 0px 0px 238px;
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 200px), 0 100%);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 80% calc(100% - 80px), 80% 50%, 20% 50%, 20% calc(100% - 80px), 0 100%);
   }
   brd1::after {
-    inset: 3px 2px 241px;
-    background: var(--bg2);
-    
+    inset: 2px 2px 242px;
+    background: linear-gradient(#0003, #0007), url("https://ik.imagekit.io/dzl/gen/tt/45-degree-fabric-dark.png?tr=rt-90"), radial-gradient(circle at bottom, #2c3e50, #bdc3c7);;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, calc(80% + 3px) calc(100% - 78px), calc(80% + 3px) 50%, calc(20% - 3px) 50%, calc(20% - 3px) calc(100% - 78px), 0 100%);
   }
   
   brd3, brd4 {
     display: block;
     padding: 2px 2px 3px;
-    background: var(--bg3);
+    background: #a6a499;
     clip-path: polygon(0 0, 100% 0, 100% calc(100% - 200px), 50% 100%, 0 calc(100% - 200px));
   }
   brd4 {
-    background: var(--bg4);
+    background: linear-gradient(#0002, #0004), url("https://ik.imagekit.io/dzl/gen/tt/45-degree-fabric-dark.png?tr=rt-90"), radial-gradient(circle at bottom, #2c3e50, #bdc3c7);
     clip-path: polygon(0 0, 100% 0, 100% calc(100% - 198px), 50% 100%, 0 calc(100% - 197px));
   }
   
@@ -59,28 +47,26 @@
     filter: drop-shadow(4px 6px 10px #000A);
   }
   
-  name {
+  
+  name, quote {
     display: block;
     text-transform: uppercase;
     text-align: center;
-    padding: 4px;
     margin: 0px -34px;
+  }
+  name {
+    padding: 4px;
     background: #0004;
     font-size: 33px;
-  }
-  
+  }  
   quote {
-    display: block;
-    text-transform: uppercase;
-    text-align: center;
     padding: 14px 0px;
-    margin: 0px -34px;
     background: linear-gradient(#0003, #0001, #0003);
   }
   
   .content {
     padding: 240px 30px 30px;
-    margin-bottom: 200px;
+    margin-bottom: 160px;
     text-align: justify;
     font: 16px courier;
   
