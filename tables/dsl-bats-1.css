@@ -27,36 +27,21 @@
     background: #0002;
     
   }
-  
-  --bg: radial-gradient(circle at bottom, #2c5364, #203a43, #0f2027); /*  */
-  --bg: radial-gradient(circle at bottom, #93291e, #ed213a); /* sin red */
-  --bg: radial-gradient(circle at bottom, #ffffff, #ffefba); /* paper? */
+    
   --bg: radial-gradient(circle at bottom, #2c3e50, #bdc3c7); /*  grey steel */
-  --bg: radial-gradient(circle at bottom, #dfa76e, #864b39, #44343e, #302b31); /* dull sunset */
-  --bg: radial-gradient(circle at bottom, #240b36, #c31432); /* witching hour */
-  --bg: radial-gradient(circle at bottom, #a2ab58, #636363); /* exposed */
-  --bg: radial-gradient(circle at bottom left, #4b134f, #c94b4b); /* bighead */
-  --bg: radial-gradient(circle at bottom, #c06c84, #6c5b7b, #355c7d); /* girly sunset */
-  --bg: radial-gradient(circle at bottom left, #24243e, #302b63, #0f0c29); /* royal blue */
-  --bg: radial-gradient(circle at top left, #cbb4d4, #20002c); /* royal purple */
-  --bg: radial-gradient(circle at bottom, #000c40, #f0f2f0); /* blueish  */
-  --bg: radial-gradient(circle at bottom, #000c40, #f0f2f0); /* ? */
   
+  --bg2: linear-gradient(#0002, #0004), var(--bg);
   
-  --bg2: radial-gradient(circle at bottom, #240b36, #c31432);
-  --bg2: radial-gradient(circle at bottom, #ffffff, #ffefba); /* paper? */
-  --bg2: var(--bg);
-  --bg2: radial-gradient(circle at bottom, #000c40, #f0f2f0); /* blueish */
   
   brd3, brd4 {
     display: block;
     padding: 4px;
-    background: linear-gradient(#fff8, #0008), var(--bg);
     background: var(--bg);
     clip-path: var(--shape2);
   }
   brd4 {
     background: var(--bg);
+    background: #0002;
     background: #0002;
     
   }
