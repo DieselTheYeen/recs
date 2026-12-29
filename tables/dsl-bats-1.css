@@ -1,6 +1,10 @@
 /* Cemetery Table 1 - Center portrait with evil laugh */
 .dsl-ceme-v1 {
+  --c1: #2c3e50;
+  --c2: #bdc3c7;
+  
   width: 560px;
+  width: calc(560px + 20px + 20px);
   margin: 40px auto;
   color: #ccc;
   position: relative;
@@ -10,7 +14,7 @@
   brd1 {
     display: block;
     position: relative;
-    padding: 40px 40px 0px;
+    padding: 40px 60px 0px;
   }
   brd1::before, brd1::after {
     content: '';
@@ -18,12 +22,12 @@
     z-index: -1;
     background: #a6a499;
     inset: 0px 0px 238px;
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 80% calc(100% - 80px), 80% 50%, 20% 50%, 20% calc(100% - 80px), 0 100%);
+    clip-path: polygon(0 0, 100% 0, 100% 102px, calc(100% - 20px) 142px, calc(100% - 20px) 100%, 80% calc(100% - 80px), 80% 50%, 20% 50%, 20% calc(100% - 80px), 20px 100%, 20px 142px, 0 102px);
   }
   brd1::after {
     inset: 2px 2px 242px;
-    background: linear-gradient(#0003, #0007), url("https://ik.imagekit.io/dzl/gen/tt/45-degree-fabric-dark.png?tr=rt-90"), radial-gradient(circle at bottom, #2c3e50, #bdc3c7);;
-    clip-path: polygon(0 0, 100% 0, 100% 100%, calc(80% + 3px) calc(100% - 78px), calc(80% + 3px) 50%, calc(20% - 3px) 50%, calc(20% - 3px) calc(100% - 78px), 0 100%);
+    background: linear-gradient(#0003, #0007), url("https://ik.imagekit.io/dzl/gen/tt/45-degree-fabric-dark.png?tr=rt-90"), radial-gradient(circle at bottom, var(--c1), var(--c2));
+    clip-path: polygon(0 0, 100% 0, 100% 100px, calc(100% - 20px) 140px, calc(100% - 20px) 100%, calc(80% + 3px) calc(100% - 78px), calc(80% + 3px) 50%, calc(20% - 3px) 50%, calc(20% - 3px) calc(100% - 78px), 20px 100%, 20px 140px, 0 100px);
   }
   
   brd3, brd4 {
@@ -33,7 +37,7 @@
     clip-path: polygon(0 0, 100% 0, 100% calc(100% - 200px), 50% 100%, 0 calc(100% - 200px));
   }
   brd4 {
-    background: linear-gradient(#0002, #0004), url("https://ik.imagekit.io/dzl/gen/tt/45-degree-fabric-dark.png?tr=rt-90"), radial-gradient(circle at bottom, #2c3e50, #bdc3c7);
+    background: linear-gradient(#0002, #0004), url("https://ik.imagekit.io/dzl/gen/tt/45-degree-fabric-dark.png?tr=rt-90"), radial-gradient(circle at bottom, var(--c1), var(--c2));
     clip-path: polygon(0 0, 100% 0, 100% calc(100% - 198px), 50% 100%, 0 calc(100% - 197px));
   }
   
