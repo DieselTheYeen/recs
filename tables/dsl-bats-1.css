@@ -1,24 +1,59 @@
 /* Cemetery Table 1 - Center portrait with evil laugh */
 .dsl-ceme-v1 {
-  width: 760px;
-  margin: auto;
+  --shape1: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 200px), 0 100%); 
+  --shape2: polygon(0 0, 100% 0, 100% calc(100% - 200px), 50% 100%, 0 calc(100% - 200px));
+  width: 740px;
+  margin: 40px auto;
+  color: #ccc;
   position: relative;
+  z-index: 0;
+
+  brd1 {
+    display: block;
+    position: relative;
+    padding: 40px 60px 0px;
+  }
+  brd1::before, brd1::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    background: #ff0;
+    inset: 0px 0px 240px;
+    clip-path: var(--shape1);
+  }
+  brd1::after {
+    inset: 8px 8px 250px;
+    background: #0002;
+    
+  }
+  
+  brd3, brd4 {
+    display: block;
+    padding: 8px;
+    background: linear-gradient(#fff8, #0008), radial-gradient(circle at bottom, red, blue, green);
+    clip-path: var(--shape2);
+  }
+  brd4 {
+    background: radial-gradient(circle at bottom, red, blue, green);
+    
+  }
   
   .art {
-    position: relative;
     width: 520px;
     background: var(--img) center/100%;
     aspect-ratio: 966 / 1193;
-    margin: auto;
+    margin: 0px auto -240px;
+    position: relative;
+    z-index: 2;
   }
   
   .content {
-    padding: 300px 24px 023px;
-    margin-top: -270px;
+    padding: 240px 30px 30px;
+    margin-bottom: 200px;
     text-align: justify;
     font: 16px courier;
-    background: url('https://images.unsplash.com/photo-1742758521760-b4408e9825d4?q=80&w=900&fit=crop&blur=200') center / cover;
-    
+    /*background: url('https://images.unsplash.com/photo-1742758521760-b4408e9825d4?q=80&w=900&fit=crop&blur=200') center / cover;*/
+  
     b, .mycode_b {
       color: white;
     }
