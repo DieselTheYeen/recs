@@ -9,6 +9,19 @@
   z-index: 0;
   filter: drop-shadow(4px 6px 20px #000A);
 
+  
+    
+  
+  --bg: url("https://ik.imagekit.io/dzl/gen/tt/45-degree-fabric-dark.png?tr=rt-90"), radial-gradient(circle at bottom, #2c3e50, #bdc3c7); /*  grey steel */  
+  --bg2: linear-gradient(#0002, #0004), var(--bg);
+  
+  --base: url("https://ik.imagekit.io/dzl/gen/tt/45-degree-fabric-dark.png?tr=rt-90"), radial-gradient(circle at bottom, #2c3e50, #bdc3c7); /*  grey steel */
+  --bg1: linear-gradient(gold), var(--base);
+  --bg2: linear-gradient(#0003, #0007), var(--base);
+  --bg3: var(--bg1);
+  --bg4: linear-gradient(#0002, #0004), var(--base);
+  
+  
   brd1 {
     display: block;
     position: relative;
@@ -18,31 +31,25 @@
     content: '';
     position: absolute;
     z-index: -1;
-    background: var(--bg2);
+    background: var(--bg1);
     inset: 0px 0px 238px;
     clip-path: var(--shape1);
   }
   brd1::after {
     inset: 4px 4px 246px;
-    background: #0002;
+    background: var(--bg2);
     
   }
-    
-  --bg: radial-gradient(circle at bottom, #2c3e50, #bdc3c7); /*  grey steel */
-  
-  --bg2: linear-gradient(#0002, #0004), var(--bg);
   
   
   brd3, brd4 {
     display: block;
     padding: 4px;
-    background: var(--bg);
+    background: var(--bg3);
     clip-path: var(--shape2);
   }
   brd4 {
-    background: var(--bg);
-    background: #0002;
-    background: #0002;
+    background: var(--bg4);
     
   }
   
