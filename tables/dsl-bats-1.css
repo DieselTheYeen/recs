@@ -1,7 +1,5 @@
 /* Cemetery Table 1 - Center portrait with evil laugh */
 .dsl-ceme-v1 {
-  --shape1: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 200px), 0 100%); 
-  --shape2: polygon(0 0, 100% 0, 100% calc(100% - 200px), 50% 100%, 0 calc(100% - 200px));
   width: 560px;
   margin: 40px auto;
   color: #ccc;
@@ -21,7 +19,6 @@
   --bg3: var(--bg1);
   --bg4: linear-gradient(#0002, #0004), var(--base);
   
-  
   brd1 {
     display: block;
     position: relative;
@@ -33,10 +30,10 @@
     z-index: -1;
     background: var(--bg1);
     inset: 0px 0px 238px;
-    clip-path: var(--shape1);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 200px), 0 100%);
   }
   brd1::after {
-    inset: 4px 4px 246px;
+    inset: 3px 2px 241px;
     background: var(--bg2);
     
   }
@@ -44,13 +41,13 @@
   
   brd3, brd4 {
     display: block;
-    padding: 4px;
+    padding: 2px 2px 3px;
     background: var(--bg3);
-    clip-path: var(--shape2);
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 200px), 50% 100%, 0 calc(100% - 200px));
   }
   brd4 {
     background: var(--bg4);
-    
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 198px), 50% 100%, 0 calc(100% - 197px));
   }
   
   .art {
@@ -63,12 +60,20 @@
     filter: drop-shadow(4px 6px 10px #000A);
   }
   
+  quote {
+    display: block;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 14px 0px;
+    margin: 0px -34px;
+    background: linear-gradient(#0003, #0001, #0003);
+  }
+  
   .content {
     padding: 240px 30px 30px;
     margin-bottom: 200px;
     text-align: justify;
     font: 16px courier;
-    /*background: url('https://images.unsplash.com/photo-1742758521760-b4408e9825d4?q=80&w=900&fit=crop&blur=200') center / cover;*/
   
     b, .mycode_b {
       color: white;
