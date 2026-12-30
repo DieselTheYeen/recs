@@ -2,15 +2,22 @@
   width: 700px;
   margin: 40px auto;
   
+  --bg1: linear-gradient(40deg, gold, #000A), url('https://cdna.artstation.com/p/assets/images/images/022/943/120/large/max-suleimanov-dv-150.jpg') center 0px / cover;
+  --bg2: linear-gradient(#0002, #000A), url('https://cdna.artstation.com/p/assets/images/images/022/943/120/large/max-suleimanov-dv-150.jpg') center 0px / cover;
+  --bg3: linear-gradient(40deg, gold, #000A), url('https://cdna.artstation.com/p/assets/images/images/022/943/120/large/max-suleimanov-dv-150.jpg') center 0px / cover;
+  --bg4: linear-gradient(#0002, #000A), url('https://cdna.artstation.com/p/assets/images/images/022/943/120/large/max-suleimanov-dv-150.jpg') center 0px / cover;
+  
   brd1, brd2 {
     display: block;
     position: relative;
+    z-index: 0;
   }
   brd1::before {
     content: '';
     position: absolute;
+    z-index: -1;
     inset: 0 0 280px;
-    background: #0004;
+    background: var(--bg1);
     --drop: 140px;
     --bw: 70px;
     --bh: 70px;
@@ -20,8 +27,9 @@
   brd1::after {
     content: '';
     position: absolute;
+    z-index: -1;
     inset: 0 0 280px;
-    background: #0004;
+    background: var(--bg2);
     --drop: 140px;
     --bw: 70px;
     --bh: 70px;
@@ -31,8 +39,9 @@
   brd2::before {
     content: '';
     position: absolute;
+    z-index: -1;
     inset: 0 70px;
-    background: #0004;
+    background: var(--bg3);
     --v1: 570px;
     --v2: 480px;
     --v3: 190px;
@@ -42,8 +51,9 @@
   brd2::after {
     content: '';
     position: absolute;
+    z-index: -1;
     inset: 0 78px 12px;
-    background: #0004;
+    background: var(--bg4);
     --v1: 562px;
     --v2: 472px;
     --v3: 182px;
