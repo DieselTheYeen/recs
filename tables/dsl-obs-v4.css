@@ -9,39 +9,53 @@
   brd1::before {
     content: '';
     position: absolute;
-    inset: 0 0 0px;
+    inset: 0 0 280px;
     background: #0004;
     --drop: 140px;
     --bw: 70px;
     --bh: 70px;
     --bp: calc(100% - calc((700px - var(--bw) - var(--bw)) * 0.5));
     clip-path: polygon(0 var(--drop), 50% 0, 100% var(--drop), 100% calc(100% - var(--bh)), calc(100% - var(--bw)) 100%, 50% var(--bp), var(--bw) 100%, 0 calc(100% - var(--bh)));
-    /*background: url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22700%22%20height%3D%22700%22%3E%3Cpath%20d%3D%22M0%20140%20350%200l350%20140V630l-70%2070-140-140h-280l-140%20140-70-70z%22%20%2F%3E%3C%2Fsvg%3E')*/
-    
-     /*
-    border: solid red;
-    border-width: 140px 0 410px;
-    --svg: url('data:image/svg+xml,%3Csvg%20style%3D%22stroke%3Agold%3Bstroke-width%3A8%3Bfill%3A%2300f%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22700%22%20height%3D%22700%22%20viewBox%3D%22-4%20-4%20704%20704%22%3E%3Cpath%20d%3D%22M0%20140%20350%200l350%20140v330l-70%2070-140-140H210L70%20540%200%20470z%22%2F%3E%3Cpath%20d%3D%22M70%200h560v300l-70%2070v200L350%20700%20140%20570V370l-70-70Z%22%2F%3E%3C%2Fsvg%3E');
-    border-image: var(--svg) 150 0 410 fill stretch;
-      */
+  }
+  brd1::after {
+    content: '';
+    position: absolute;
+    inset: 0 0 280px;
+    background: #0004;
+    --drop: 140px;
+    --bw: 70px;
+    --bh: 70px;
+    --bp: calc(100% - calc((700px - var(--bw) - var(--bw)) * 0.5));
+    clip-path: polygon(8px calc(var(--drop) + 6px), 50% 8px, calc(100% - 8px) calc(var(--drop) + 6px), calc(100% - 8px) calc(100% - var(--bh) - 4px), calc(100% - var(--bw)) calc(100% - 12px), 50% calc(var(--bp) - 12px), var(--bw) calc(100% - 12px), 8px calc(100% - var(--bh) - 4px));
   }
   brd2::before {
     content: '';
     position: absolute;
-    inset: 0 20px;
+    inset: 0 70px;
     background: #0004;
-    --v1: 240px;
-    --v2: 120px;
-    --v3: 30px;
-    --h1: 100px;
+    --v1: 570px;
+    --v2: 480px;
+    --v3: 190px;
+    --h1: 80px;
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--v1)), calc(100% - var(--h1)) calc(100% - var(--v2)), calc(100% - var(--h1)) calc(100% - var(--v3)), 50% 100%, var(--h1) calc(100% - var(--v3)), var(--h1) calc(100% - var(--v2)), 0 calc(100% - var(--v1)) );
+  }
+  brd2::after {
+    content: '';
+    position: absolute;
+    inset: 0 78px 12px;
+    background: #0004;
+    --v1: 562px;
+    --v2: 472px;
+    --v3: 182px;
+    --h1: 80px;
     clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--v1)), calc(100% - var(--h1)) calc(100% - var(--v2)), calc(100% - var(--h1)) calc(100% - var(--v3)), 50% 100%, var(--h1) calc(100% - var(--v3)), var(--h1) calc(100% - var(--v2)), 0 calc(100% - var(--v1)) );
   }
   
   post {
-    opacity: 0.1;
     display: block;
     text-align: justify;
     color: #aaa;
+    padding: 420px 100px 520px;
   }
   b, .mycode_b {
     color: #e7c540;
